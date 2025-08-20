@@ -1,0 +1,11 @@
+# export_pdf.py
+
+from markdown import markdown
+from weasyprint import HTML
+
+def export_markdown_to_pdf(md_path: str, pdf_path: str):
+    with open(md_path, "r", encoding="utf-8") as f:
+        md_text = f.read()
+    html_body = markdown(md_text, output_format="html5")
+    final_html = HTML_SHELL.format(html_body=html_body)
+    HTML(string=final_html).write_pdf(pdf_path)

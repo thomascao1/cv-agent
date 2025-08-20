@@ -1,0 +1,6 @@
+crewai
+crewai-tools
+python-dotenv
+jinja2
+markdown
+pdfkit
